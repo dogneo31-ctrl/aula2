@@ -3,15 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <title>Cadastro Simples</title>
+
+    
+
 </head>
 <body>
 
     <h2>Cadastro</h2>
 
    
-      <form method="POST" action="cadastrarPessoa.php">
+      <form method="post" action="cadastrarPessoa.php">
          <label for="nome">nome:</label>
-        <input type="text" name="nome" required placeholder="Digite seu nome">
+        <input type="text" name="nome" required placeholder="Digite seu nome" autofocus>
          <br> <br>
         <label for="email">email:</label>
         <input type="text" name="email" required placeholder="Digite seu email">
@@ -20,7 +23,9 @@
         <input type="text" name="telefone" required placeholder="Digite seu telefone">
 
         <input type="submit" value="Enviar">
+
+         
     </form>
-   
+     <a href="index.html">voltar</a>
 </body>
 </html>
